@@ -19,3 +19,6 @@ pub use jsonrpsee::Extensions;
 #[doc(hidden)]
 #[path = "./private.rs"]
 pub mod __private;
+
+#[cfg(feature = "markers")]
+pub use self::handler::marker as markers;

@@ -55,6 +55,7 @@ ts-heapless = ["ts-rs/heapless-impl"]
 ts-semver = ["ts-rs/semver-impl"]
 ts-smol-str = ["ts-rs/smol_str-impl"]
 ts-tokio = ["ts-rs/tokio-impl"]
+markers = []
 
 [dev-dependencies]
 rstest = "0.25.0"
